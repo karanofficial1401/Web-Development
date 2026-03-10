@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Local Storage Example</title>
+</head>
+
+<body>
+
+<h1 id="heading1">This is a heading</h1>
+<p id="para">Lorem ipsum dolor sit amet.</p>
+<button id="box" type="button">Click me</button>
+
+<script>
+
+const heading = document.getElementById("heading1");
+const button = document.getElementById("box");
+
+button.onclick = function(){
+    localStorage.setItem("name","Karan");
+    alert("Name saved in localStorage");
+}
+
+</script>
+
+</body>
+</html>
